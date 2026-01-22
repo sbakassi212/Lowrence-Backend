@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+*.exe
+*.obj
+.vs/
+Debug/
+Release/
